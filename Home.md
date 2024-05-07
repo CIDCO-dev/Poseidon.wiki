@@ -4,4 +4,4 @@ Poseidon is a ROS-based software distribution aimed at providing a toolkit for b
 
 ## Platforms
 
-- Stand-Alone dataloggers (Ex: Hydroblock)
+- Stand-Alone Dataloggers (Ex: Hydroblock)
